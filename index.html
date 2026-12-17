@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filhotes de Gato Bengal Premium | Happy Bengal</title>
+<meta name="description" content="Filhotes de Bengal com pedigree certificado, saudáveis, sociáveis e com garantia. Acompanhe a próxima ninhada e garanta o seu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--laranja:#FF8600;--amarelo:#F5B921;--texto:#2b2b2b;--suave:#5a5a5a}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;color:var(--texto);background:linear-gradient(115deg,#e8f6fb 0%,#f2f7f5 35%,#fdf0f3 75%,#fdeef6 100%);overflow-x:hidden}
+h1,h2,h3{font-family:'Poppins',sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:56px 0}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.on{opacity:1;transform:none}
+/* header */
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--texto)}
+.logo img{width:58px;height:58px;object-fit:cover;border-radius:50%}
+.logo .nome{font-family:'Poppins';font-size:26px;line-height:1}
+.logo .nome b{font-weight:700}
+.logo .nome span{display:block;color:var(--laranja);font-size:19px;letter-spacing:5px;font-weight:600}
+.contato-topo{text-align:right;font-size:15px;font-weight:600}
+.contato-topo a{color:var(--texto);text-decoration:none;display:block}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:34px 0 10px}
+.eyebrow{font-weight:700;font-size:15px;margin-bottom:14px}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.14;font-weight:800}
+h1 .laranja{color:var(--laranja)}
+.hero p{color:var(--suave);font-size:18px;line-height:1.55;margin:22px 0 28px;max-width:520px}
+.btn{display:inline-block;background:var(--laranja);color:#fff;font-family:'Poppins';font-weight:700;font-size:16px;padding:15px 32px;border-radius:10px;text-decoration:none;box-shadow:0 10px 24px rgba(255,134,0,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(255,134,0,.45)}
+.hero-foto{position:relative;justify-self:center;width:min(480px,88vw);aspect-ratio:1}
+.hero-foto .circulo{position:absolute;inset:4% -2% -2% 8%;background:#F6B73C;border-radius:50%}
+.hero-foto img.principal{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.pontinhos{position:absolute;left:-14px;top:16%;width:110px;height:74px;background-image:radial-gradient(#6c7ce0 4px,transparent 4.5px);background-size:18px 18px;opacity:.85}
+.badge{position:absolute;width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:36px;color:#fff;box-shadow:0 10px 22px rgba(0,0,0,.18);z-index:2}
+.badge.verde{background:#37c978;right:-6px;top:4%}
+.badge.vermelho{background:#f2544a;left:-18px;bottom:16%;width:66px;height:66px;font-size:30px}
+/* carrossel filhotes */
+.carrossel{overflow:hidden;padding:26px 0 6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.trilho{display:flex;gap:26px;width:max-content;animation:desliza 32s linear infinite}
+.carrossel:hover .trilho{animation-play-state:paused}
+.trilho img{width:210px;height:165px;object-fit:cover;border-radius:18px}
+@keyframes desliza{to{transform:translateX(-50%)}}
+/* cards + video */
+.cards-video{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:#fff;border-radius:16px;padding:26px 20px;text-align:center;box-shadow:0 12px 30px rgba(60,80,110,.10);cursor:pointer;transition:transform .25s,box-shadow .25s;outline:none}
+.card:hover,.card:focus,.card.aberto{transform:translateY(-6px);box-shadow:0 20px 38px rgba(255,134,0,.22)}
+.card img{width:118px;height:118px;object-fit:contain}
+.card h3{font-size:17px;margin-top:10px}
+.card .extra{max-height:0;overflow:hidden;opacity:0;transition:max-height .45s ease,opacity .45s ease,margin .45s;color:var(--suave);font-size:15px;line-height:1.5}
+.card:hover .extra,.card:focus .extra,.card.aberto .extra{max-height:180px;opacity:1;margin-top:10px}
+.card .dica{font-size:12px;color:var(--laranja);font-weight:700;margin-top:8px;letter-spacing:.4px}
+video{width:100%;border-radius:18px;box-shadow:0 16px 36px rgba(60,80,110,.18);background:#fff}
+.video-bloco h2{font-size:30px;margin:24px 0 14px}
+.video-bloco p{color:var(--suave);line-height:1.6;font-size:16.5px;margin-bottom:12px}
+/* depoimentos */
+.depo{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.kicker{color:var(--laranja);font-weight:700;font-size:14px;letter-spacing:.6px}
+h2.titulo{font-size:clamp(30px,3.6vw,44px);line-height:1.2;font-weight:800}
+.depo-card{background:#fff;border-radius:18px;padding:38px 40px;box-shadow:0 14px 34px rgba(60,80,110,.10);min-height:190px}
+.depo-card blockquote{font-size:19px;line-height:1.6;color:#444;font-style:italic;transition:opacity .4s}
+.depo-card .autor{margin-top:16px;font-weight:700;color:var(--laranja);font-style:normal}
+.pontos{display:flex;gap:8px;margin-top:22px}
+.pontos button{width:11px;height:11px;border-radius:50%;border:none;background:#d8d8d8;cursor:pointer;padding:0}
+.pontos button.ativo{background:var(--laranja)}
+/* características */
+.caract{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.caract h2{text-align:center;grid-column:1/-1;font-size:clamp(30px,3.6vw,42px);font-weight:800}
+.barra{margin-bottom:20px}
+.barra label{font-size:14px;font-weight:700;display:flex;justify-content:space-between;margin-bottom:7px}
+.barra label output{color:var(--laranja)}
+.trilha{height:15px;background:#e3e7ea;border-radius:99px;overflow:hidden}
+.preenchimento{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#ffb03a,var(--laranja));transition:width 1.3s ease}
+.caract img.lado{width:100%;height:100%;min-height:380px;object-fit:cover;border-radius:20px;box-shadow:0 16px 36px rgba(60,80,110,.16)}
+/* banner ninhada */
+.banner{background:linear-gradient(100deg,#F7C948,#F5B921);border-radius:18px;display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden;box-shadow:0 18px 40px rgba(245,185,33,.35)}
+.banner img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.banner .texto{padding:46px 48px}
+.banner h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2;font-weight:800}
+.banner p{font-weight:600;margin:14px 0 26px;font-size:16.5px}
+.btn-whats{display:inline-flex;align-items:center;gap:10px;background:#22b45e;color:#fff;font-family:'Poppins';font-weight:700;font-size:16px;padding:15px 30px;border-radius:10px;text-decoration:none;box-shadow:0 10px 24px rgba(34,180,94,.4);transition:transform .2s}
+.btn-whats:hover{transform:translateY(-3px)}
+/* números */
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center;padding:64px 0 20px}
+.numero .icone{width:104px;height:104px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:48px;color:#fff}
+.numero .valor{font-family:'Poppins';font-size:52px;font-weight:800;line-height:1}
+.numero .rotulo{font-weight:700;color:#444;margin-top:6px}
+.vermelho-c{color:#f2544a}.verde-c{color:#37c978}.azul-c{color:#6c7ce0}
+.bg-vermelho{background:#f2544a}.bg-verde{background:#37c978}.bg-azul{background:#6c7ce0}
+/* estrelas */
+.estrelas h2{text-align:center;font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:38px}
+.estrelas-palco{position:relative;max-width:760px;margin:0 auto;text-align:center}
+.estrelas-palco img{width:100%;height:560px;object-fit:cover;object-position:top center;border-radius:20px;box-shadow:0 18px 40px rgba(60,80,110,.2);transition:opacity .4s}
+.estrelas-palco .nome-celeb{font-family:'Poppins';font-weight:700;font-size:20px;margin-top:18px}
+.seta{position:absolute;top:46%;transform:translateY(-50%);background:rgba(255,255,255,.92);border:none;width:52px;height:52px;border-radius:50%;font-size:26px;color:#6c7ce0;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.15);z-index:2}
+.seta:hover{background:#fff;color:var(--laranja)}
+.seta.ant{left:-70px}.seta.prox{right:-70px}
+/* garanta / vagas */
+.duas-col{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.duas-col img.lado{width:100%;height:100%;min-height:360px;object-fit:cover;border-radius:20px;box-shadow:0 16px 36px rgba(60,80,110,.16)}
+.duas-col h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.22;text-align:center;margin-bottom:24px}
+.duas-col p{color:var(--suave);line-height:1.65;font-size:16.5px;margin-bottom:16px}
+.centro{text-align:center}
+.vagas h2{text-align:center;font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:36px}
+.vagas-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+.vagas p{color:var(--suave);line-height:1.65;font-size:16.5px;margin-bottom:16px}
+.vagas strong{color:var(--texto)}
+.ultimos{display:flex;gap:18px;align-items:flex-start}
+.ultimos .ampulheta{font-size:52px;color:var(--laranja);line-height:1}
+.ultimos h3{font-size:24px;line-height:1.3;margin-bottom:12px}
+/* rodapé */
+footer{position:relative;text-align:center;padding:70px 0 0;overflow:hidden}
+footer .copy{font-size:14px;color:var(--suave);padding-bottom:8px}
+footer img.espiando{width:min(340px,70vw);display:block;margin:0 auto -6px;border-radius:24px 24px 0 0}
+@media(max-width:900px){
+.hero,.cards-video,.depo,.caract,.duas-col,.vagas-grid{grid-template-columns:1fr}
+.banner{grid-template-columns:1fr}
+.banner img{min-height:240px;max-height:320px}
+.numeros{grid-template-columns:1fr;gap:44px}
+.seta.ant{left:8px}.seta.prox{right:8px}
+.estrelas-palco img{height:440px}
+.contato-topo{font-size:13px}
+section{padding:42px 0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#"><img src="assets/mascote.png" alt="Mascote Happy Bengal"><span class="nome"><b>Happy</b><span>bengal</span></span></a>
+  <div class="contato-topo">
+    <a href="mailto:happy@filhotesdebengal.com.br">happy@filhotesdebengal.com.br</a>
+    <a href="https://wa.me/5511985023433" target="_blank" rel="noopener">(11) 98502-3433</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="eyebrow">Saudáveis, Sociáveis e com Garantia!</div>
+    <h1>Filhotes de <span class="laranja">Gato</span><br><span class="laranja">Bengal</span> Premium</h1>
+    <p>Encontre o Bengal dos seus sonhos com total segurança! Filhotes com pedigree certificado, criados com carinho e acompanhamento veterinário, prontos para trazer alegria à sua casa.</p>
+    <a class="btn" href="https://wa.me/5511985023433?text=Ol%C3%A1!%20Quero%20garantir%20meu%20filhote%20de%20Bengal." target="_blank" rel="noopener">Garanta já o seu!</a>
+  </div>
+  <div class="hero-foto">
+    <div class="pontinhos"></div><div class="circulo"></div>
+    <img class="principal" src="assets/hero.jpg" alt="Tutora abraçando um gato Bengal de rosetas">
+    <div class="badge verde">🐾</div><div class="badge vermelho">🐱</div>
+  </div>
+</div>
+
+<div class="carrossel" aria-label="Carrossel de filhotes de Bengal">
+  <div class="trilho" id="trilho-filhotes"></div>
+</div>
+
+<section class="cards-video reveal">
+  <div class="cards">
+    <div class="card" tabindex="0"><img src="assets/icone-1.jpg" alt=""><h3>Pedigree Certificado</h3><div class="extra">Cada filhote acompanha pedigree oficial, com a linhagem registrada e comprovada dos pais.</div><div class="dica">TOQUE PARA SABER MAIS</div></div>
+    <div class="card" tabindex="0"><img src="assets/icone-2.jpg" alt=""><h3>Garantia de Saúde</h3><div class="extra">Filhotes examinados por veterinário, vacinados e vermifugados, com garantia de saúde em contrato.</div><div class="dica">TOQUE PARA SABER MAIS</div></div>
+    <div class="card" tabindex="0"><img src="assets/icone-3.jpg" alt=""><h3>Socializados</h3><div class="extra">Criados dentro de casa, acostumados com pessoas, sons e rotina familiar desde os primeiros dias.</div><div class="dica">TOQUE PARA SABER MAIS</div></div>
+    <div class="card" tabindex="0"><img src="assets/icone-4.jpg" alt=""><h3>Suporte Exclusivo</h3><div class="extra">Acompanhamento pós-entrega para adaptação, alimentação e cuidados do seu Bengal.</div><div class="dica">TOQUE PARA SABER MAIS</div></div>
+  </div>
+  <div class="video-bloco">
+    <video src="assets/video-bengal.mp4" poster="assets/video-poster.jpg" autoplay muted loop playsinline controls></video>
+    <h2>O Gato que Transforma Seu Dia!</h2>
+    <p>O Bengal é conhecido por sua personalidade vibrante e amor por brincadeiras. Assistir a um Bengal em ação é como ter um pequeno atleta em casa, sempre pronto para explorar, pular e interagir.</p>
+    <p>Essa raça única combina a beleza exótica com uma energia inigualável, perfeita para famílias ativas ou quem busca um companheiro cheio de vida.</p>
+  </div>
+</section>
+
+<section class="depo reveal">
+  <div><div class="kicker">Testemunhos</div><h2 class="titulo">Tutores felizes e satisfeitos</h2></div>
+  <div>
+    <div class="depo-card"><blockquote id="depo-texto"></blockquote><div class="autor" id="depo-autor"></div></div>
+    <div class="pontos" id="depo-pontos"></div>
+  </div>
+</section>
+
+<section class="caract reveal">
+  <h2>Características</h2>
+  <div id="barras"></div>
+  <img class="lado" src="assets/tutores-sofa.jpg" alt="Tutores felizes com seu gato Bengal no sofá">
+</section>
+
+<section class="reveal" style="padding-top:10px">
+  <div class="banner">
+    <img src="assets/tutores-filhotes.jpg" alt="Tutora com filhotes de Bengal">
+    <div class="texto">
+      <h2>Acompanhe a próxima ninhada</h2>
+      <p>Chame no WhatsApp para conhecer nossos futuros filhotes e entrar na lista de espera.</p>
+      <a class="btn-whats" href="https://wa.me/5511964383314?text=Ol%C3%A1!%20Quero%20acompanhar%20a%20pr%C3%B3xima%20ninhada%20de%20Bengal." target="_blank" rel="noopener">💬 Chamar no WhatsApp · (11) 96438-3314</a>
+    </div>
+  </div>
+</section>
+
+<section class="numeros reveal" style="padding-top:20px">
+  <div class="numero"><div class="icone bg-vermelho">🏠</div><div class="valor vermelho-c"><span class="conta" data-alvo="127">0</span>+</div><div class="rotulo">Lares Felizes</div></div>
+  <div class="numero"><div class="icone bg-verde">📅</div><div class="valor verde-c"><span class="conta" data-alvo="9">0</span>+</div><div class="rotulo">Anos de Experiência</div></div>
+  <div class="numero"><div class="icone bg-azul">🚩</div><div class="valor azul-c"><span class="conta" data-alvo="26">0</span>+</div><div class="rotulo">Estados Atendidos</div></div>
+</section>
+
+<section class="estrelas reveal">
+  <h2>O gatinho preferido das estrelas</h2>
+  <div class="estrelas-palco">
+    <button class="seta ant" id="celeb-ant" aria-label="Anterior">‹</button>
+    <img id="celeb-img" src="assets/celeb-grazi.jpg" alt="Grazi Massafera com seu gato Bengal">
+    <button class="seta prox" id="celeb-prox" aria-label="Próxima">›</button>
+    <div class="nome-celeb" id="celeb-nome">Grazi Massafera</div>
+  </div>
+</section>
+
+<section class="duas-col reveal">
+  <div>
+    <h2>Garanta Seu Filhote de Bengal Agora!</h2>
+    <p>Os filhotes da Friggacat são criados com carinho, possuem pedigree certificado e acompanhamento veterinário. Não perca a chance de ter um Bengal saudável, sociável e cheio de energia!</p>
+    <p>Visite nosso espaço e conheça os filhotes pessoalmente!<br>Entre em contato pelo <strong>WhatsApp: (11) 98502-3433</strong></p>
+  </div>
+  <img class="lado" src="assets/familia.jpg" alt="Família feliz com gato Bengal em casa">
+</section>
+<div class="centro reveal" style="padding-bottom:30px"><a class="btn" href="https://wa.me/5511985023433?text=Ol%C3%A1!%20Quero%20reservar%20meu%20Bengal!" target="_blank" rel="noopener">Quero Reservar Meu Bengal!</a></div>
+
+<section class="vagas reveal">
+  <h2>Vagas Limitadas para Novos Tutores!</h2>
+  <div class="vagas-grid">
+    <div>
+      <p>Os filhotes de Bengal são altamente procurados e trabalhamos com um número reduzido de reservas para garantir a qualidade e o bem-estar dos gatinhos.</p>
+      <p><strong>Não corra o risco de perder seu filhote!</strong> Faça sua reserva agora e tenha a certeza de levar para casa um Bengal puro, saudável e bem socializado.</p>
+    </div>
+    <div class="ultimos">
+      <div class="ampulheta">⏳</div>
+      <div><h3>Últimos filhotes disponíveis neste mês!</h3>
+      <p>Ainda temos alguns filhotes disponíveis, garanta já o seu ou faça sua reserva para as próximas ninhadas.</p></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer>
+  <div class="copy">Copyright © 2025 Happy Bengal</div>
+  <img class="espiando" src="assets/filhote-3.jpg" alt="Filhote de Bengal espiando">
+</footer>
+
+<script>
+// carrossel de filhotes (duplicado para loop contínuo)
+const trilho=document.getElementById('trilho-filhotes');
+let imgs='';
+for(let volta=0;volta<2;volta++)for(let i=1;i<=6;i++)imgs+=`<img src="assets/filhote-${i}.jpg" alt="Filhote de Bengal ${i}">`;
+trilho.innerHTML=imgs;
+// cards interativos (clique no mobile)
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>{
+  const aberto=c.classList.contains('aberto');
+  document.querySelectorAll('.card').forEach(x=>x.classList.remove('aberto'));
+  if(!aberto)c.classList.add('aberto');
+}));
+// depoimentos
+const depos=[
+ {t:'“Valeu cada centavo! É um gato lindo, carinhoso e cheio de energia.”',a:'— Ricardo P.'},
+ {t:'“Chegou super socializado, já usando a caixinha e pedindo colo no primeiro dia. O suporte depois da entrega fez toda a diferença.”',a:'— Mariana S.'},
+ {t:'“O pedigree veio certinho e o acompanhamento veterinário nos deu total segurança. Hoje ele é o xodó da família inteira.”',a:'— Família Almeida'}
+];
+let di=0;const dt=document.getElementById('depo-texto'),da=document.getElementById('depo-autor'),dp=document.getElementById('depo-pontos');
+depos.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Depoimento '+(i+1));b.onclick=()=>mostraDepo(i);dp.appendChild(b)});
+function mostraDepo(i){di=i;dt.style.opacity=0;setTimeout(()=>{dt.textContent=depos[i].t;da.textContent=depos[i].a;dt.style.opacity=1;
+ [...dp.children].forEach((b,j)=>b.classList.toggle('ativo',j===i))},250)}
+mostraDepo(0);setInterval(()=>mostraDepo((di+1)%depos.length),5500);
+// características do Bengal
+const caract=[['Afeto',85],['Atividade',95],['Queda de pelos',30],['Brincadeiras',95],['Inteligência',90],['Pet-friendly',85]];
+document.getElementById('barras').innerHTML=caract.map(([n,v])=>
+ `<div class="barra"><label>${n}<output>${v}%</output></label><div class="trilha"><div class="preenchimento" data-v="${v}"></div></div></div>`).join('');
+// celebridades
+const celebs=[
+ {img:'assets/celeb-grazi.jpg',nome:'Grazi Massafera'},
+ {img:'assets/celeb-megan.jpg',nome:'Megan Fox'},
+ {img:'assets/celeb-sofia.jpg',nome:'Sofia Richie'}
+];
+let ci=0;const cimg=document.getElementById('celeb-img'),cnome=document.getElementById('celeb-nome');
+function mostraCeleb(i){ci=(i+celebs.length)%celebs.length;cimg.style.opacity=0;
+ setTimeout(()=>{cimg.src=celebs[ci].img;cimg.alt=celebs[ci].nome+' com seu gato Bengal';cnome.textContent=celebs[ci].nome;cimg.style.opacity=1},250)}
+document.getElementById('celeb-ant').onclick=()=>mostraCeleb(ci-1);
+document.getElementById('celeb-prox').onclick=()=>mostraCeleb(ci+1);
+setInterval(()=>mostraCeleb(ci+1),6000);
+// animações ao rolar: reveal, barras e contadores
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;e.target.classList.add('on');
+ e.target.querySelectorAll('.preenchimento').forEach(p=>p.style.width=p.dataset.v+'%');
+ e.target.querySelectorAll('.conta').forEach(el=>{
+  const alvo=+el.dataset.alvo;let atual=0;const passo=Math.max(1,Math.round(alvo/50));
+  const t=setInterval(()=>{atual+=passo;if(atual>=alvo){atual=alvo;clearInterval(t)}el.textContent=atual},28);
+ });
+ io.unobserve(e.target);
+}),{threshold:.18});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
